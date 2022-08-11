@@ -1,0 +1,21 @@
+[
+    {
+        "fileHash": "sha256-9de3379d12f0a02826f20dbcd5bb8561fdab6708e56741df6fbf7ef5956951d8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/RyDEOP/my-cloudstream-plugins",
+        "fileSize": 13560,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "RyDEOP"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 2,
+        "internalName": "LiveTVProvider",
+        "description": "Live TV and Radio channel list",
+        "url": "https://raw.githubusercontent.com/RyDEOP/my-cloudstream-plugins/builds/LiveTVProvider.cs3",
+        "name": "LiveTVProvider"
+    }
+]
