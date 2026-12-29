@@ -1,0 +1,8 @@
+{
+  "name": "RyDEOP Plugins",
+  "description": "Personal CloudStream extensions",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/RyDEOP/my-cloudstream-plugins/builds/plugins.json"
+  ]
+}
